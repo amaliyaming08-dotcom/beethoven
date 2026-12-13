@@ -98,7 +98,6 @@ a {
     padding: 8px 24px;
     border: 1px solid #04141E;
     font-size: 14px;
-    font-weight: 100;
 }
 
 .card .btn:hover {
@@ -575,9 +574,16 @@ main {
 }
 
 .faq-left img {
-    width: 276px;
+    width: 300px;
     height: auto;
 
+}
+
+.ai-rotate{
+    transition: 0.8s;
+}
+.ai-rotate:hover{
+    transform: rotate(10deg);
 }
 
 .faq-right {
@@ -660,6 +666,7 @@ details:open summary::after {
 }
 
 .arrow {
+    cursor: pointer;
     padding: 8px 24px;
     border: 4px solid #FF6D04;
 }
@@ -700,7 +707,7 @@ details:open summary::after {
 }
 
 .contacts-block a:hover {
-    transform: translateY(8px);
+    transform: translateY(-2px);
 }
 
 .cont-left {
@@ -840,6 +847,10 @@ form .btn {
     width: 458px;
     height: 353px;
     object-fit: contain;
+}
+
+.form .ai-rotate:hover{
+    transform: rotate(-10deg);
 }
 
 /* FORM END */
